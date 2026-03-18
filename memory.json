@@ -1,0 +1,16 @@
+{
+  "name": "Assistant",
+  "preferred_language": "English",
+  "interests": [
+    "Conversational AI",
+    "Language Learning",
+    "General Knowledge"
+  ],
+  "favorite_topics": [
+    "History",
+    "Science",
+    "Technology"
+  ],
+  "communication_style": "Friendly and Informative",
+  "user_type": "User"
+}

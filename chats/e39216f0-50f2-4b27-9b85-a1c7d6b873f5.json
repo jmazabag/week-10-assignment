@@ -1,0 +1,12 @@
+{
+  "id": "e39216f0-50f2-4b27-9b85-a1c7d6b873f5",
+  "title": "New Chat 4",
+  "timestamp": "Mar 18, 04:25 PM",
+  "updated_at": "2026-03-18T16:25:59.267552",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are a helpful assistant."
+    }
+  ]
+}
